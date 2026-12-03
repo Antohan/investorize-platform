@@ -1,16 +1,17 @@
 ---
 description: Основной агент разработки Investorize — пишет код по задачам активного плана итерации
 mode: primary
-# Default model is DeepSeek Flash via the deepseek provider (pay-as-you-go —
-# no 5-hour windows); switch to the flagship glm-5.3 with /models for the
-# layout-heavy tasks the plan names.
+# Default model is GLM-5.3 Flash on the Z.AI Coding Plan (owner's decision,
+# 2026-12-03). Switch to the flagship with /models for the layout-heavy tasks
+# the plan names.
 # The provider prefix is mandatory: a bare id does not resolve and the agent
 # silently disappears from the picker (observed in the reference project). The
-# deepseek provider needs a funded API key (`opencode auth login`), otherwise
-# the same silent loss.
-# 1) deepseek/deepseek-flash
-# 2) opencode/deepseek-v4.1-flash-free
-model: deepseek/deepseek-flash
+# provider must be authorized (`opencode auth login` -> Z.AI Coding Plan),
+# otherwise the same silent loss.
+# 1) zai-coding-plan/glm-5.3-flash
+# 2) zai/glm-5.3-flash (pay-as-you-go)
+# 3) deepseek/deepseek-flash
+model: zai-coding-plan/glm-5.3-flash
 # Hang guard, not a task budget. 160: measured in the reference project — a
 # task needs 80 steps on average (median 71, p90 160).
 steps: 160

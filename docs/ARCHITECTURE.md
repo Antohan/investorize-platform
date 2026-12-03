@@ -449,8 +449,9 @@ MCP.
 | Визуальные задачи: терминальные дампы | Макет в Figma и настоящие снимки браузера (`scripts/shoot.mjs`) |
 | Навык `tui-fundamentals` | Содержание экранов — снимки Snowball; вид — `docs/UI-BRIEF.md` и макет в Figma |
 
-Модели и закрепления — как в `mailcat`: подтверждается владельцем при запуске
-первой сессии.
+Модели: агент `implementer` — GLM-5.3-flash из Z.AI Coding Plan
+(`zai-coding-plan/glm-5.3-flash`, решение владельца 03.12.2026);
+`tinvest-specialist` — флагман `zai/glm-5.3`.
 
 **Репозиторий и ветки.** Пустой репозиторий `investorize-platform` на GitHub
 создан владельцем. Первый коммит на `main` (README и `.gitignore`) и ветку

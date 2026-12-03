@@ -4,6 +4,12 @@
 `docs/PLAN-TEMPLATE.md` §2. Отклонение от плана или золотых правил — только
 через запись здесь.
 
+## 2026-12-03 · iter1 · Решение владельца · Модель агента implementer
+
+- Сделано: агент `implementer` переведён с `deepseek/deepseek-flash` на `zai-coding-plan/glm-5.3-flash` (Z.AI Coding Plan); правки в `AGENTS.md`, плане, handoff и архитектуре.
+- Решения: решение владельца до первой сессии. `tinvest-specialist` остаётся на `zai/glm-5.3` — не менялся.
+- Отклонения от плана/золотых правил: нет.
+
 ## 2026-12-03 · iter1:I-3 · Документация и агентская инфраструктура
 
 - Сделано: процесс `mailcat` перенесён в репозиторий — вручную, вне сессии агента: `AGENTS.md`, `opencode.json`, агенты `implementer`, `tinvest-specialist`, `security-reviewer`, команды `/stage`, `/check`, `/close`, `/design`, `/release`, навык `tinvest-reference` со сторожем `check-skill.sh`, скрипты; документация в `docs/` — дизайн разбит на `ARCHITECTURE.md`, `SECURITY.md`, `TESTING.md`, `ROADMAP.md`, плюс `UI-BRIEF.md`, `GO-BEST-PRACTICES.md`, `TINVEST-REFERENCE.md`, план, исследование Snowball, архив документации старого бэкенда.

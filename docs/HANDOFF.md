@@ -9,7 +9,8 @@
 
 ## Открыто
 - Владельцу до D-1: проверить в opencode `whoami` (Figma MCP); Push делает владелец.
-- До C-1: `opencode auth login` → DeepSeek (модель агента `implementer`).
+- До первой сессии: `opencode auth login` → Z.AI Coding Plan, если провайдер ещё
+  не авторизован.
 
 ## Не трогать
 - Токен — только `backend/.env` (в `.gitignore`); агент файл не открывает; `backend/testdata/live/` вне git; утилиту записи эталонов агент не запускает.

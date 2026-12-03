@@ -175,16 +175,16 @@ separate conversation; a coding session receives a task and returns a report.
 A ten-message discussion inside a session re-bills its whole context ten
 times.
 
-**Models.** Flash by default — pinned as `deepseek/deepseek-flash` (deepseek
-provider, pay-as-you-go: авторизуйте `opencode auth login` → DeepSeek до
-первой сессии). The provider prefix is mandatory: a bare id does not resolve
-and the agent silently disappears from lists — observed. `tinvest-specialist`
-is the only deliberate exception: it pins the flagship `zai/glm-5.3`, because
-the API contracts and the money formulas are the riskiest part of the project.
-Every other subagent (`security-reviewer` included) inherits the session model —
-do not pin a `model:` in its file (same silent-disappearance failure mode).
-Flagship in the main session only on an explicit user decision (layout-heavy
-tasks).
+**Models.** GLM-5.3 Flash by default — pinned as
+`zai-coding-plan/glm-5.3-flash` (Z.AI Coding Plan subscription; авторизуйте
+`opencode auth login` → Z.AI Coding Plan до первой сессии). The provider
+prefix is mandatory: a bare id does not resolve and the agent silently
+disappears from lists — observed. `tinvest-specialist` is the only deliberate
+exception: it pins the flagship `zai/glm-5.3`, because the API contracts and
+the money formulas are the riskiest part of the project. Every other subagent
+(`security-reviewer` included) inherits the session model — do not pin a
+`model:` in its file (same silent-disappearance failure mode). Flagship in the
+main session only on an explicit user decision (layout-heavy tasks).
 
 ## Handoff file
 

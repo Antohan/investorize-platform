@@ -49,7 +49,7 @@ U-4. D-1 можно запускать уже сейчас — параллел�
 
 ### Подготовка
 
-- [ ] **P-0. Репозиторий — сделано 03.12.2026.** Клон `investorize-platform`,
+- [x] **P-0. Репозиторий — сделано 03.12.2026.** Клон `investorize-platform`,
       коммит на `main` (`README.md`, `.gitignore`), ветка `dev`, обе ветки на
       GitHub, `.env` в `backend/.env`. Открыто одно — проверить в opencode
       `whoami` (Figma MCP) до D-1.

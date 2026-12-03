@@ -1,7 +1,7 @@
 # Investorize — HANDOFF
 
 ## Сделано
-- `bb665a5` — P-0: репозиторий, `main` + `dev`. I-3 — см. `git log` (документация и инфраструктура агента).
+- `b1fc3a2` — iter1 I-3: документация и агентская инфраструктура; `bb665a5` — P-0: репозиторий.
 
 ## Дальше
 - I-1 «Перенос бэкенда» (`docs/PLAN-ITER1.md` §3): копия рабочего дерева `/Users/antohan/projects/investorize-backend` в `backend/`, путь модуля `github.com/Antohan/investorize-platform/backend`.

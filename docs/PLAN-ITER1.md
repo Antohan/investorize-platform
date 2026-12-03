@@ -88,7 +88,7 @@ U-4. D-1 можно запускать уже сейчас — параллел�
       `grep -rnE "^package [a-z_]*_" backend --include=*.go` — пусто;
       `gofmt -l backend` — пусто.
 
-- [ ] **I-3. Документация и агентская инфраструктура — сделано вне сессии
+- [x] **I-3. Документация и агентская инфраструктура — сделано вне сессии
       03.12.2026.** В репозитории действует процесс `mailcat`: `AGENTS.md`,
       `opencode.json`, агенты (`implementer`, `tinvest-specialist`,
       `security-reviewer`), команды (`/stage`, `/check`, `/close`, `/design`,
